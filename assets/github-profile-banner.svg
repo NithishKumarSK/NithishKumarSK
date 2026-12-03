@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="320" viewBox="0 0 1280 320" role="img" aria-labelledby="title desc">
+  <title id="title">Nithish Kumar Mukkam — AI engineering and reproducible research</title>
+  <desc id="desc">A midnight navy banner with restrained cyan research-network lines and professional text.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#101827"/><stop offset="1" stop-color="#17283a"/></linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#56d6d0"/><stop offset="1" stop-color="#83bfff"/></linearGradient>
+  </defs>
+  <rect width="1280" height="320" fill="url(#bg)"/>
+  <g fill="none" stroke="url(#accent)" stroke-opacity=".24" stroke-width="1.4">
+    <path d="M790 42 900 90 1010 48 1120 102 1230 54"/><path d="M760 144 870 190 980 145 1090 202 1200 151 1270 184"/><path d="M830 270 930 225 1035 278 1140 230 1245 278"/><path d="M900 90 870 190 930 225M1010 48 980 145 1035 278M1120 102 1090 202 1140 230M1230 54 1200 151 1245 278"/>
+  </g>
+  <g fill="#79d9d4" fill-opacity=".8"><circle cx="790" cy="42" r="3"/><circle cx="900" cy="90" r="3"/><circle cx="1010" cy="48" r="3"/><circle cx="1120" cy="102" r="3"/><circle cx="1230" cy="54" r="3"/><circle cx="760" cy="144" r="3"/><circle cx="870" cy="190" r="3"/><circle cx="980" cy="145" r="3"/><circle cx="1090" cy="202" r="3"/><circle cx="1200" cy="151" r="3"/><circle cx="830" cy="270" r="3"/><circle cx="930" cy="225" r="3"/><circle cx="1035" cy="278" r="3"/><circle cx="1140" cy="230" r="3"/><circle cx="1245" cy="278" r="3"/></g>
+  <rect x="72" y="72" width="5" height="176" rx="2.5" fill="url(#accent)"/>
+  <text x="104" y="145" fill="#f4f7fb" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="36" font-weight="650" letter-spacing="1.3">NITHISH KUMAR MUKKAM</text>
+  <text x="104" y="190" fill="#b9c8d8" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="19" font-weight="400" letter-spacing=".35">AI engineering  ·  software verification  ·  reproducible research</text>
+  <text x="104" y="229" fill="#70d9d3" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="15" font-weight="600" letter-spacing="1.5">BUILD FOR THE RESULT. VERIFY THE EDGE CASES. KEEP THE EVIDENCE.</text>
+</svg>
